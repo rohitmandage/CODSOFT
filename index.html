@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | CODSOFT</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER & NAVBAR ===== */
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 25px 0 35px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 30px;
+      margin-bottom: 20px;
+    }
+
+    .nav-btn {
+      color: white;
+      text-decoration: none;
+      margin-left: 12px;
+      font-weight: bold;
+      padding: 8px 18px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .home { background: #198754; }     /* Green */
+    .about-btn { background: #0dcaf0; }/* Sky Blue */
+    .skills-btn { background: #fd7e14;}/* Orange */
+    .exp-btn { background: #dc3545; }  /* Red */
+
+    .nav-btn:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    header h1 {
+      text-align: center;
+      font-size: 36px;
+    }
+
+    header p {
+      text-align: center;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0d6efd;
+    }
+
+    /* ===== ABOUT ===== */
+    .about {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .about img {
+      width: 180px;
+      border-radius: 50%;
+      border: 4px solid #0d6efd;
+    }
+
+    .about p {
+      max-width: 600px;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #fff;
+      padding: 15px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      font-weight: bold;
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+
+    /* ===== RESUME ===== */
+    .resume a {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #0d6efd;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .resume a:hover {
+      background: #084298;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact p {
+      text-align: center;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER / HOME -->
+  <header id="home">
+    <nav>
+      <a href="#home" class="nav-btn home">Home</a>
+      <a href="#about" class="nav-btn about-btn">About Me</a>
+      <a href="#skills" class="nav-btn skills-btn">Skills</a>
+      <a href="#experience" class="nav-btn exp-btn">Experience</a>
+    </nav>
+
+    <h1>Rohit Sandip Mandage</h1>
+    <p>Web Developer | HTML | CSS | JavaScript</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <img src="profile.jpg" alt="Profile Photo">
+      <p>
+        Hello! I am a beginner web developer passionate about creating
+        responsive and user-friendly websites. I am currently learning
+        HTML, CSS, and JavaScript and building projects to improve my skills.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>SQL</li>
+      <li>Oracle</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>A responsive personal portfolio website using HTML and CSS.</p>
+    </div>
+
+    <div class="card">
+      <h3>Landing Page</h3>
+      <p>A modern landing page design for a product or service.</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <p style="text-align:center;">
+      Fresher <br>
+      CODSOFT Internship – Web Development
+    </p>
+  </section>
+
+  <!-- RESUME -->
+  <section class="resume" style="text-align:center;">
+    <h2>Resume</h2>
+    <a href="resume.pdf" download>Download Resume</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: rohitmandage2006@gmail.com</p>
+    <p>Phone: +91 8766831201</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Rohit Sandip Mandage | CODSOFT Internship</p>
+  </footer>
+
+</body>
+</html>
